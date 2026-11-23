@@ -1,6 +1,6 @@
 {
  "repo": "dependency-inventory",
- "generated_at": "2026-11-16T12:56:01.555515+00:00",
+ "generated_at": "2026-11-23T14:56:53.744417+00:00",
  "packages": [
   {
    "ecosystem": "GitHub Actions",
@@ -105,7 +105,7 @@
    "ecosystem": "GitHub Actions",
    "package": "reihlinstinct/repo-checks",
    "version": null,
-   "spec": "5d4442070254cdc98f36a1cdbe8137b8cb014d30",
+   "spec": "c2f8c84fbe0f336bf7cedae46547cc4645e807d5",
    "repo": "dependency-inventory",
    "file": ".github/workflows/privacy-guard.yml",
    "direct": true
