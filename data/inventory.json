@@ -41,7 +41,7 @@
    "ecosystem": "GitHub Actions",
    "package": "reihlinstinct/repo-checks",
    "version": null,
-   "spec": "5d4442070254cdc98f36a1cdbe8137b8cb014d30",
+   "spec": "c2f8c84fbe0f336bf7cedae46547cc4645e807d5",
    "repo": ".github",
    "file": ".github/workflows/privacy-guard.yml",
    "direct": true
@@ -63,6 +63,1041 @@
    "repo": ".github",
    "file": ".github/workflows/vuln-scan.yml",
    "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "archive-mcp",
+   "file": ".github/workflows/ci.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "archive-mcp",
+   "file": ".github/workflows/ci.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/setup-node",
+   "version": null,
+   "spec": "949feb2413d6458794dcd2491c4babbbce0c15c1",
+   "repo": "archive-mcp",
+   "file": ".github/workflows/ci.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "archive-mcp",
+   "file": ".github/workflows/ci.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "archive-mcp",
+   "file": ".github/workflows/code-layout.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "reihlinstinct/repo-checks",
+   "version": null,
+   "spec": "c2f8c84fbe0f336bf7cedae46547cc4645e807d5",
+   "repo": "archive-mcp",
+   "file": ".github/workflows/code-layout.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "archive-mcp",
+   "file": ".github/workflows/codeql.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "github/codeql-action",
+   "version": null,
+   "spec": "33d7b85da1a04171e211befe2c739303b9a4c066",
+   "repo": "archive-mcp",
+   "file": ".github/workflows/codeql.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "github/codeql-action",
+   "version": null,
+   "spec": "33d7b85da1a04171e211befe2c739303b9a4c066",
+   "repo": "archive-mcp",
+   "file": ".github/workflows/codeql.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "archive-mcp",
+   "file": ".github/workflows/codeql.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "archive-mcp",
+   "file": ".github/workflows/dependency-review.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/dependency-review-action",
+   "version": "5",
+   "spec": "v5",
+   "repo": "archive-mcp",
+   "file": ".github/workflows/dependency-review.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "archive-mcp",
+   "file": ".github/workflows/dependency-review.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "archive-mcp",
+   "file": ".github/workflows/deploy.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/setup-node",
+   "version": null,
+   "spec": "949feb2413d6458794dcd2491c4babbbce0c15c1",
+   "repo": "archive-mcp",
+   "file": ".github/workflows/deploy.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "reihlinstinct/gemini-pr-review",
+   "version": null,
+   "spec": "d0e3c66f4724b5fb5a6e6133aae43c8adaedf277",
+   "repo": "archive-mcp",
+   "file": ".github/workflows/gemini-review.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "archive-mcp",
+   "file": ".github/workflows/layout.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "archive-mcp",
+   "file": ".github/workflows/privacy-guard.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "reihlinstinct/repo-checks",
+   "version": null,
+   "spec": "a56446ab17c2bd61370670740f604199c354d939",
+   "repo": "archive-mcp",
+   "file": ".github/workflows/privacy-guard.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "reihlinstinct/dependency-inventory",
+   "version": null,
+   "spec": "0976a9cc34d3b34a5f8c65b45953678bba92f0b2",
+   "repo": "archive-mcp",
+   "file": ".github/workflows/vuln-scan.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "reihlinstinct/dependency-inventory",
+   "version": null,
+   "spec": "0976a9cc34d3b34a5f8c65b45953678bba92f0b2",
+   "repo": "archive-mcp",
+   "file": ".github/workflows/vuln-scan.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "fflate",
+   "version": null,
+   "spec": "^0.8.3",
+   "repo": "archive-mcp",
+   "file": "package.json",
+   "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "wrangler",
+   "version": null,
+   "spec": "^4",
+   "repo": "archive-mcp",
+   "file": "package.json",
+   "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@cloudflare/kv-asset-handler",
+   "version": "0.5.0",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@cloudflare/unenv-preset",
+   "version": "2.16.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@cloudflare/workerd-darwin-64",
+   "version": "1.20261116.1",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@cloudflare/workerd-darwin-arm64",
+   "version": "1.20261116.1",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@cloudflare/workerd-linux-64",
+   "version": "1.20261116.1",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@cloudflare/workerd-linux-arm64",
+   "version": "1.20261116.1",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@cloudflare/workerd-windows-64",
+   "version": "1.20261116.1",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@cspotcode/source-map-support",
+   "version": "0.8.1",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@emnapi/runtime",
+   "version": "1.11.3",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/aix-ppc64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/android-arm",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/android-arm64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/android-x64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/darwin-arm64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/darwin-x64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/freebsd-arm64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/freebsd-x64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-arm",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-arm64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-ia32",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-loong64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-mips64el",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-ppc64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-riscv64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-s390x",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-x64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/netbsd-arm64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/netbsd-x64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/openbsd-arm64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/openbsd-x64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/openharmony-arm64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/sunos-x64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/win32-arm64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/win32-ia32",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/win32-x64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/colour",
+   "version": "1.1.0",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-darwin-arm64",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-darwin-x64",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-freebsd-wasm32",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-libvips-darwin-arm64",
+   "version": "1.3.4",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-libvips-darwin-x64",
+   "version": "1.3.4",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-libvips-linux-arm",
+   "version": "1.3.4",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-libvips-linux-arm64",
+   "version": "1.3.4",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-libvips-linux-ppc64",
+   "version": "1.3.4",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-libvips-linux-riscv64",
+   "version": "1.3.4",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-libvips-linux-s390x",
+   "version": "1.3.4",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-libvips-linux-x64",
+   "version": "1.3.4",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-libvips-linuxmusl-arm64",
+   "version": "1.3.4",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-libvips-linuxmusl-x64",
+   "version": "1.3.4",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-linux-arm",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-linux-arm64",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-linux-ppc64",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-linux-riscv64",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-linux-s390x",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-linux-x64",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-linuxmusl-arm64",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-linuxmusl-x64",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-wasm32",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-webcontainers-wasm32",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-win32-arm64",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-win32-ia32",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-win32-x64",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@jridgewell/resolve-uri",
+   "version": "3.1.3",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@jridgewell/sourcemap-codec",
+   "version": "1.6.0",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@jridgewell/trace-mapping",
+   "version": "0.3.9",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@poppinss/colors",
+   "version": "4.1.6",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@poppinss/dumper",
+   "version": "0.6.5",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@poppinss/exception",
+   "version": "1.2.3",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@sindresorhus/is",
+   "version": "7.2.0",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@speed-highlight/core",
+   "version": "1.2.24",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "blake3-wasm",
+   "version": "2.1.5",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "cookie",
+   "version": "1.1.1",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "detect-libc",
+   "version": "2.1.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "error-stack-parser-es",
+   "version": "1.0.5",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "esbuild",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "fflate",
+   "version": "0.8.3",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "fsevents",
+   "version": "2.3.3",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "kleur",
+   "version": "4.1.5",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "miniflare",
+   "version": "5.20261116.0-beta",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "path-to-regexp",
+   "version": "6.3.0",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "pathe",
+   "version": "2.0.3",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "semver",
+   "version": "7.8.6",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "sharp",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "supports-color",
+   "version": "10.2.2",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "tslib",
+   "version": "2.9.1",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "undici",
+   "version": "7.30.1",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "unenv",
+   "version": "2.0.0-rc.24",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "workerd",
+   "version": "1.20261116.1",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "wrangler",
+   "version": "4.163.0",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "ws",
+   "version": "8.21.0",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "youch",
+   "version": "4.1.0-beta.10",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "youch-core",
+   "version": "0.3.3",
+   "spec": null,
+   "repo": "archive-mcp",
+   "file": "package-lock.json",
+   "direct": false
   },
   {
    "ecosystem": "GitHub Actions",
@@ -203,7 +1238,7 @@
    "ecosystem": "GitHub Actions",
    "package": "reihlinstinct/repo-checks",
    "version": null,
-   "spec": "5d4442070254cdc98f36a1cdbe8137b8cb014d30",
+   "spec": "c2f8c84fbe0f336bf7cedae46547cc4645e807d5",
    "repo": "bikes-for-jerusalem",
    "file": ".github/workflows/privacy-guard.yml",
    "direct": true
@@ -284,7 +1319,7 @@
    "ecosystem": "GitHub Actions",
    "package": "reihlinstinct/repo-checks",
    "version": null,
-   "spec": "c9a60fadeecab75bde9674e96b3d76a5e2fe6645",
+   "spec": "81f3dd292a8e7b7a5b2686f957dd7d6e2408b6f7",
    "repo": "collaboration-docs",
    "file": ".github/workflows/ci.yml",
    "direct": true
@@ -347,9 +1382,27 @@
    "ecosystem": "GitHub Actions",
    "package": "github/codeql-action",
    "version": null,
-   "spec": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
+   "spec": "33d7b85da1a04171e211befe2c739303b9a4c066",
    "repo": "collaboration-docs",
    "file": ".github/workflows/scorecard.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "collaboration-docs",
+   "file": ".github/workflows/shared-checks-shadow.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "collaboration-docs",
+   "file": ".github/workflows/shared-checks-shadow.yml",
    "direct": true
   },
   {
@@ -419,7 +1472,7 @@
    "ecosystem": "GitHub Actions",
    "package": "reihlinstinct/repo-checks",
    "version": null,
-   "spec": "5d4442070254cdc98f36a1cdbe8137b8cb014d30",
+   "spec": "c2f8c84fbe0f336bf7cedae46547cc4645e807d5",
    "repo": "dependency-inventory",
    "file": ".github/workflows/privacy-guard.yml",
    "direct": true
@@ -653,7 +1706,7 @@
    "ecosystem": "GitHub Actions",
    "package": "reihlinstinct/repo-checks",
    "version": null,
-   "spec": "5d4442070254cdc98f36a1cdbe8137b8cb014d30",
+   "spec": "c2f8c84fbe0f336bf7cedae46547cc4645e807d5",
    "repo": "electricity-plan-calculator",
    "file": ".github/workflows/privacy-guard.yml",
    "direct": true
@@ -806,7 +1859,7 @@
    "ecosystem": "GitHub Actions",
    "package": "reihlinstinct/repo-checks",
    "version": null,
-   "spec": "5d4442070254cdc98f36a1cdbe8137b8cb014d30",
+   "spec": "c2f8c84fbe0f336bf7cedae46547cc4645e807d5",
    "repo": "free-sidewalks-stats",
    "file": ".github/workflows/privacy-guard.yml",
    "direct": true
@@ -948,6 +2001,15 @@
   },
   {
    "ecosystem": "GitHub Actions",
+   "package": "actions/upload-artifact",
+   "version": null,
+   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+   "repo": "gemel-what-if",
+   "file": ".github/workflows/ci.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
    "package": "actions/checkout",
    "version": null,
    "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -960,6 +2022,15 @@
    "package": "actions/setup-node",
    "version": null,
    "spec": "949feb2413d6458794dcd2491c4babbbce0c15c1",
+   "repo": "gemel-what-if",
+   "file": ".github/workflows/ci.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/upload-artifact",
+   "version": null,
+   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
    "repo": "gemel-what-if",
    "file": ".github/workflows/ci.yml",
    "direct": true
@@ -1004,7 +2075,7 @@
    "ecosystem": "GitHub Actions",
    "package": "github/codeql-action",
    "version": null,
-   "spec": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
+   "spec": "33d7b85da1a04171e211befe2c739303b9a4c066",
    "repo": "gemel-what-if",
    "file": ".github/workflows/codeql.yml",
    "direct": true
@@ -1013,7 +2084,7 @@
    "ecosystem": "GitHub Actions",
    "package": "github/codeql-action",
    "version": null,
-   "spec": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
+   "spec": "33d7b85da1a04171e211befe2c739303b9a4c066",
    "repo": "gemel-what-if",
    "file": ".github/workflows/codeql.yml",
    "direct": true
@@ -1157,7 +2228,7 @@
    "ecosystem": "GitHub Actions",
    "package": "reihlinstinct/repo-checks",
    "version": null,
-   "spec": "04e60256af9fa84cb134111217e5f20c19da87dd",
+   "spec": "81f3dd292a8e7b7a5b2686f957dd7d6e2408b6f7",
    "repo": "gemel-what-if",
    "file": ".github/workflows/privacy-guard.yml",
    "direct": true
@@ -1193,7 +2264,7 @@
    "ecosystem": "GitHub Actions",
    "package": "github/codeql-action",
    "version": null,
-   "spec": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
+   "spec": "33d7b85da1a04171e211befe2c739303b9a4c066",
    "repo": "gemel-what-if",
    "file": ".github/workflows/scorecard.yml",
    "direct": true
@@ -1302,1752 +2373,6 @@
    "package": "actions/checkout",
    "version": null,
    "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/bounded-tree-snapshot.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/bounded-tree-snapshot.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/ci.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": "7",
-   "spec": "v7",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/ci.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/setup-python",
-   "version": "7",
-   "spec": "v7",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/ci.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": "7",
-   "spec": "v7",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/ci.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/ci.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/setup-python",
-   "version": null,
-   "spec": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/ci.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": "7",
-   "spec": "v7",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/ci.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/setup-python",
-   "version": "7",
-   "spec": "v7",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/ci.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/ci.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/ci.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/setup-python",
-   "version": null,
-   "spec": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/ci.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/ci.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/code-layout.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "reihlinstinct/repo-checks",
-   "version": null,
-   "spec": "c2f8c84fbe0f336bf7cedae46547cc4645e807d5",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/code-layout.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "reihlinstinct/gemini-pr-review",
-   "version": null,
-   "spec": "d0e3c66f4724b5fb5a6e6133aae43c8adaedf277",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/gemini-review.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/geni-protected-household-create.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/geni-protected-household-create.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/geni-union-child-create.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/geni-union-child-create.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/guarded-family-additions.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/guarded-family-additions.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/household-precreate-read.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/household-precreate-read.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/household-relationship-read.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/household-relationship-read.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/name-update-child-create.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/name-update-child-create.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/oauth-bootstrap-test.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/setup-python",
-   "version": null,
-   "spec": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/oauth-bootstrap-test.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/setup-node",
-   "version": null,
-   "spec": "949feb2413d6458794dcd2491c4babbbce0c15c1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/oauth-bootstrap-test.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/oauth-bootstrap-test.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/one-time-parent-pilot.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/one-time-parent-pilot.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/parent-household-read.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/parent-household-read.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/parent-pair-batch-create.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/parent-pair-batch-create.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/pilot-get-diagnostics.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/pilot-get-diagnostics.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/pilot-get-matches.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/pilot-get-matches.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/pilot-get-profile.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/pilot-get-profile.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/pilot-get-reconcile.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/pilot-get-reconcile.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/pilot-get-verify.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/pilot-get-verify.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/protected-alias-append.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/protected-alias-append.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/protected-english-name-update.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/protected-english-name-update.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/protected-parent-addition.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/protected-parent-addition.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/protected-profile-name-update.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/protected-profile-name-update.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/protected-relative-siblings.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/protected-relative-siblings.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/protected-source-approval.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/protected-source-approval.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/publish-image.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/publish-image.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/publish-image.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/reconcile-parent-addition.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/reconcile-parent-addition.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/relative-baseline.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/relative-baseline.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/scorecard.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/scorecard.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "ossf/scorecard-action",
-   "version": null,
-   "spec": "fa7117db83c52d787ae5a89f350999701505d78e",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/scorecard.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "github/codeql-action",
-   "version": null,
-   "spec": "33d7b85da1a04171e211befe2c739303b9a4c066",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/scorecard.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/secondary-readonly-evidence.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/secondary-readonly-evidence.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/secondary-readonly-evidence.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/source-read-reconcile.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/upload-artifact",
-   "version": null,
-   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/source-read-reconcile.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/source-slot-bridge.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/setup-node",
-   "version": null,
-   "spec": "949feb2413d6458794dcd2491c4babbbce0c15c1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/source-slot-bridge.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/token-probe.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/token-probe.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "reihlinstinct/dependency-inventory",
-   "version": null,
-   "spec": "0976a9cc34d3b34a5f8c65b45953678bba92f0b2",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/vuln-scan.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "reihlinstinct/dependency-inventory",
-   "version": null,
-   "spec": "0976a9cc34d3b34a5f8c65b45953678bba92f0b2",
-   "repo": "geni-uploader",
-   "file": ".github/workflows/vuln-scan.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "npm",
-   "package": "jose",
-   "version": null,
-   "spec": "6.1.0",
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package.json",
-   "direct": true
-  },
-  {
-   "ecosystem": "npm",
-   "package": "tweetnacl",
-   "version": null,
-   "spec": "1.0.3",
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package.json",
-   "direct": true
-  },
-  {
-   "ecosystem": "npm",
-   "package": "tweetnacl-sealedbox-js",
-   "version": null,
-   "spec": "1.2.0",
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package.json",
-   "direct": true
-  },
-  {
-   "ecosystem": "npm",
-   "package": "esbuild",
-   "version": null,
-   "spec": "0.28.2",
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package.json",
-   "direct": true
-  },
-  {
-   "ecosystem": "npm",
-   "package": "libsodium-wrappers",
-   "version": null,
-   "spec": "0.7.15",
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package.json",
-   "direct": true
-  },
-  {
-   "ecosystem": "npm",
-   "package": "miniflare",
-   "version": null,
-   "spec": "5.20261023.1-beta",
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package.json",
-   "direct": true
-  },
-  {
-   "ecosystem": "npm",
-   "package": "wrangler",
-   "version": null,
-   "spec": "4.154.0",
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package.json",
-   "direct": true
-  },
-  {
-   "ecosystem": "PyPI",
-   "package": "PyYAML",
-   "version": "6.0.3",
-   "spec": "==6.0.3",
-   "repo": "geni-uploader",
-   "file": "pyproject.toml",
-   "direct": true
-  },
-  {
-   "ecosystem": "PyPI",
-   "package": "PyYAML",
-   "version": "6.0.3",
-   "spec": "==6.0.3",
-   "repo": "geni-uploader",
-   "file": "requirements-dev.txt",
-   "direct": true
-  },
-  {
-   "ecosystem": "PyPI",
-   "package": "pytest",
-   "version": null,
-   "spec": ">=9.2.0",
-   "repo": "geni-uploader",
-   "file": "requirements-dev.txt",
-   "direct": true
-  },
-  {
-   "ecosystem": "PyPI",
-   "package": "ruff",
-   "version": "0.17.3",
-   "spec": "==0.17.3",
-   "repo": "geni-uploader",
-   "file": "requirements-dev.txt",
-   "direct": true
-  },
-  {
-   "ecosystem": "PyPI",
-   "package": "coverage",
-   "version": "7.17.2",
-   "spec": "==7.17.2",
-   "repo": "geni-uploader",
-   "file": "requirements-dev.txt",
-   "direct": true
-  },
-  {
-   "ecosystem": "PyPI",
-   "package": "setuptools",
-   "version": "84.2.1",
-   "spec": "==84.2.1",
-   "repo": "geni-uploader",
-   "file": "requirements-dev.txt",
-   "direct": true
-  },
-  {
-   "ecosystem": "PyPI",
-   "package": "wheel",
-   "version": "0.48.0",
-   "spec": "==0.48.0",
-   "repo": "geni-uploader",
-   "file": "requirements-dev.txt",
-   "direct": true
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@cloudflare/kv-asset-handler",
-   "version": "0.5.0",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@cloudflare/unenv-preset",
-   "version": "2.16.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@cloudflare/workerd-darwin-64",
-   "version": "1.20261023.1",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@cloudflare/workerd-darwin-arm64",
-   "version": "1.20261023.1",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@cloudflare/workerd-linux-64",
-   "version": "1.20261023.1",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@cloudflare/workerd-linux-arm64",
-   "version": "1.20261023.1",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@cloudflare/workerd-windows-64",
-   "version": "1.20261023.1",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@cspotcode/source-map-support",
-   "version": "0.8.1",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@emnapi/runtime",
-   "version": "1.11.3",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/aix-ppc64",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/android-arm",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/android-arm64",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/android-x64",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/darwin-arm64",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/darwin-x64",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/freebsd-arm64",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/freebsd-x64",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/linux-arm",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/linux-arm64",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/linux-ia32",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/linux-loong64",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/linux-mips64el",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/linux-ppc64",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/linux-riscv64",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/linux-s390x",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/linux-x64",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/netbsd-arm64",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/netbsd-x64",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/openbsd-arm64",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/openbsd-x64",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/openharmony-arm64",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/sunos-x64",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/win32-arm64",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/win32-ia32",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@esbuild/win32-x64",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/colour",
-   "version": "1.1.0",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-darwin-arm64",
-   "version": "0.35.5",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-darwin-x64",
-   "version": "0.35.5",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-freebsd-wasm32",
-   "version": "0.35.5",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-libvips-darwin-arm64",
-   "version": "1.3.4",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-libvips-darwin-x64",
-   "version": "1.3.4",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-libvips-linux-arm",
-   "version": "1.3.4",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-libvips-linux-arm64",
-   "version": "1.3.4",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-libvips-linux-ppc64",
-   "version": "1.3.4",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-libvips-linux-riscv64",
-   "version": "1.3.4",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-libvips-linux-s390x",
-   "version": "1.3.4",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-libvips-linux-x64",
-   "version": "1.3.4",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-libvips-linuxmusl-arm64",
-   "version": "1.3.4",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-libvips-linuxmusl-x64",
-   "version": "1.3.4",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-linux-arm",
-   "version": "0.35.5",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-linux-arm64",
-   "version": "0.35.5",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-linux-ppc64",
-   "version": "0.35.5",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-linux-riscv64",
-   "version": "0.35.5",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-linux-s390x",
-   "version": "0.35.5",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-linux-x64",
-   "version": "0.35.5",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-linuxmusl-arm64",
-   "version": "0.35.5",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-linuxmusl-x64",
-   "version": "0.35.5",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-wasm32",
-   "version": "0.35.5",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-webcontainers-wasm32",
-   "version": "0.35.5",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-win32-arm64",
-   "version": "0.35.5",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-win32-ia32",
-   "version": "0.35.5",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@img/sharp-win32-x64",
-   "version": "0.35.5",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@jridgewell/resolve-uri",
-   "version": "3.1.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@jridgewell/sourcemap-codec",
-   "version": "1.6.0",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@jridgewell/trace-mapping",
-   "version": "0.3.9",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@poppinss/colors",
-   "version": "4.1.6",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@poppinss/dumper",
-   "version": "0.6.5",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@poppinss/exception",
-   "version": "1.2.3",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@sindresorhus/is",
-   "version": "7.2.0",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "@speed-highlight/core",
-   "version": "1.2.24",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "blake3-wasm",
-   "version": "2.1.5",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "blakejs",
-   "version": "1.2.1",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "cookie",
-   "version": "1.1.1",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "detect-libc",
-   "version": "2.1.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "error-stack-parser-es",
-   "version": "1.0.5",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "esbuild",
-   "version": "0.28.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": true
-  },
-  {
-   "ecosystem": "npm",
-   "package": "fsevents",
-   "version": "2.3.3",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "jose",
-   "version": "6.1.0",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": true
-  },
-  {
-   "ecosystem": "npm",
-   "package": "kleur",
-   "version": "4.1.5",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "libsodium",
-   "version": "0.7.16",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "libsodium-wrappers",
-   "version": "0.7.15",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": true
-  },
-  {
-   "ecosystem": "npm",
-   "package": "miniflare",
-   "version": "5.20261023.1-beta",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": true
-  },
-  {
-   "ecosystem": "npm",
-   "package": "path-to-regexp",
-   "version": "6.3.0",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "pathe",
-   "version": "2.0.3",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "semver",
-   "version": "7.8.5",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "sharp",
-   "version": "0.35.5",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "supports-color",
-   "version": "10.2.2",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "tslib",
-   "version": "2.8.1",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "tweetnacl",
-   "version": "1.0.3",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": true
-  },
-  {
-   "ecosystem": "npm",
-   "package": "tweetnacl-sealedbox-js",
-   "version": "1.2.0",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": true
-  },
-  {
-   "ecosystem": "npm",
-   "package": "undici",
-   "version": "7.30.1",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "unenv",
-   "version": "2.0.0-rc.24",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "workerd",
-   "version": "1.20261023.1",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "wrangler",
-   "version": "4.154.0",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": true
-  },
-  {
-   "ecosystem": "npm",
-   "package": "ws",
-   "version": "8.21.0",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "youch",
-   "version": "4.1.0-beta.10",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "npm",
-   "package": "youch-core",
-   "version": "0.3.3",
-   "spec": null,
-   "repo": "geni-uploader",
-   "file": "oauth-bootstrap/package-lock.json",
-   "direct": false
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "actions/checkout",
-   "version": null,
-   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
    "repo": "ginot-hair-plans",
    "file": ".github/workflows/audit-result.yml",
    "direct": true
@@ -3129,6 +2454,24 @@
    "package": "actions/checkout",
    "version": null,
    "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "ginot-hair-plans",
+   "file": ".github/workflows/ci.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "ginot-hair-plans",
+   "file": ".github/workflows/ci.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/setup-python",
+   "version": null,
+   "spec": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
    "repo": "ginot-hair-plans",
    "file": ".github/workflows/ci.yml",
    "direct": true
@@ -3274,6 +2617,24 @@
    "version": null,
    "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
    "repo": "ginot-hair-plans",
+   "file": ".github/workflows/data-automerge.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/setup-python",
+   "version": null,
+   "spec": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+   "repo": "ginot-hair-plans",
+   "file": ".github/workflows/data-automerge.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "ginot-hair-plans",
    "file": ".github/workflows/dependency-review.yml",
    "direct": true
   },
@@ -3281,7 +2642,7 @@
    "ecosystem": "GitHub Actions",
    "package": "actions/dependency-review-action",
    "version": null,
-   "spec": "a1d282b36b6f3519aa1f3fc636f609c47dddb294",
+   "spec": "bbc44d14a204704ccc493733616cd1e93a0321ec",
    "repo": "ginot-hair-plans",
    "file": ".github/workflows/dependency-review.yml",
    "direct": true
@@ -3293,6 +2654,24 @@
    "spec": "d0e3c66f4724b5fb5a6e6133aae43c8adaedf277",
    "repo": "ginot-hair-plans",
    "file": ".github/workflows/gemini-review.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "ginot-hair-plans",
+   "file": ".github/workflows/gitleaks.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "gitleaks/gitleaks-action",
+   "version": null,
+   "spec": "e0c47f4f8be36e29cdc102c57e68cb5cbf0e8d1e",
+   "repo": "ginot-hair-plans",
+   "file": ".github/workflows/gitleaks.yml",
    "direct": true
   },
   {
@@ -3688,6 +3067,15 @@
    "version": null,
    "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
    "repo": "ginot-hair-plans",
+   "file": ".github/workflows/review-threads.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "ginot-hair-plans",
    "file": ".github/workflows/rishui-publish-probe.yml",
    "direct": true
   },
@@ -3767,7 +3155,7 @@
    "ecosystem": "GitHub Actions",
    "package": "ossf/scorecard-action",
    "version": null,
-   "spec": "fa7117db83c52d787ae5a89f350999701505d78e",
+   "spec": "23f22cd43608bae7a1f1fa2603d7314dee9538a5",
    "repo": "ginot-hair-plans",
    "file": ".github/workflows/scorecard.yml",
    "direct": true
@@ -3991,8 +3379,8 @@
   {
    "ecosystem": "PyPI",
    "package": "numpy",
-   "version": "2.5.4",
-   "spec": "==2.5.4",
+   "version": "2.5.5",
+   "spec": "==2.5.5",
    "repo": "ginot-hair-plans",
    "file": "requirements-lock.txt",
    "direct": true
@@ -4207,8 +3595,8 @@
   {
    "ecosystem": "PyPI",
    "package": "numpy",
-   "version": "2.5.4",
-   "spec": "==2.5.4",
+   "version": "2.5.5",
+   "spec": "==2.5.5",
    "repo": "ginot-hair-plans",
    "file": "requirements-pages.txt",
    "direct": true
@@ -4243,8 +3631,8 @@
   {
    "ecosystem": "PyPI",
    "package": "cachecontrol",
-   "version": "0.14.4",
-   "spec": "==0.14.4",
+   "version": "0.15.0",
+   "spec": "==0.15.0",
    "repo": "ginot-hair-plans",
    "file": "requirements-pip-audit.txt",
    "direct": true
@@ -4288,8 +3676,8 @@
   {
    "ecosystem": "PyPI",
    "package": "filelock",
-   "version": "4.2.10",
-   "spec": "==4.2.10",
+   "version": "4.2.12",
+   "spec": "==4.2.12",
    "repo": "ginot-hair-plans",
    "file": "requirements-pip-audit.txt",
    "direct": true
@@ -4396,8 +3784,8 @@
   {
    "ecosystem": "PyPI",
    "package": "platformdirs",
-   "version": "4.14.5",
-   "spec": "==4.14.5",
+   "version": "4.14.7",
+   "spec": "==4.14.7",
    "repo": "ginot-hair-plans",
    "file": "requirements-pip-audit.txt",
    "direct": true
@@ -4640,7 +4028,7 @@
    "ecosystem": "GitHub Actions",
    "package": "github/codeql-action",
    "version": null,
-   "spec": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
+   "spec": "33d7b85da1a04171e211befe2c739303b9a4c066",
    "repo": "givatayim-106-adapter",
    "file": ".github/workflows/codeql.yml",
    "direct": true
@@ -4649,7 +4037,7 @@
    "ecosystem": "GitHub Actions",
    "package": "github/codeql-action",
    "version": null,
-   "spec": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
+   "spec": "33d7b85da1a04171e211befe2c739303b9a4c066",
    "repo": "givatayim-106-adapter",
    "file": ".github/workflows/codeql.yml",
    "direct": true
@@ -4685,7 +4073,7 @@
    "ecosystem": "GitHub Actions",
    "package": "reihlinstinct/repo-checks",
    "version": null,
-   "spec": "5d4442070254cdc98f36a1cdbe8137b8cb014d30",
+   "spec": "c2f8c84fbe0f336bf7cedae46547cc4645e807d5",
    "repo": "givatayim-106-adapter",
    "file": ".github/workflows/privacy-guard.yml",
    "direct": true
@@ -4729,8 +4117,8 @@
   {
    "ecosystem": "PyPI",
    "package": "ruff",
-   "version": "0.17.3",
-   "spec": "==0.17.3",
+   "version": "0.17.5",
+   "spec": "==0.17.5",
    "repo": "givatayim-106-adapter",
    "file": "pyproject.toml",
    "direct": true
@@ -5036,7 +4424,7 @@
    "ecosystem": "GitHub Actions",
    "package": "reihlinstinct/repo-checks",
    "version": null,
-   "spec": "5d4442070254cdc98f36a1cdbe8137b8cb014d30",
+   "spec": "c2f8c84fbe0f336bf7cedae46547cc4645e807d5",
    "repo": "kurrent-reader",
    "file": ".github/workflows/privacy-guard.yml",
    "direct": true
@@ -5216,7 +4604,7 @@
    "ecosystem": "PyPI",
    "package": "kraken",
    "version": null,
-   "spec": ">=5.2",
+   "spec": ">=7.2",
    "repo": "kurrent-reader",
    "file": "pyproject.toml",
    "direct": true
@@ -5369,7 +4757,7 @@
    "ecosystem": "GitHub Actions",
    "package": "reihlinstinct/repo-checks",
    "version": null,
-   "spec": "5d4442070254cdc98f36a1cdbe8137b8cb014d30",
+   "spec": "c2f8c84fbe0f336bf7cedae46547cc4645e807d5",
    "repo": "mitsubishi-echonet",
    "file": ".github/workflows/privacy-guard.yml",
    "direct": true
@@ -5405,7 +4793,7 @@
    "ecosystem": "GitHub Actions",
    "package": "github/codeql-action",
    "version": null,
-   "spec": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
+   "spec": "33d7b85da1a04171e211befe2c739303b9a4c066",
    "repo": "mitsubishi-echonet",
    "file": ".github/workflows/scorecard.yml",
    "direct": true
@@ -5495,7 +4883,7 @@
    "ecosystem": "GitHub Actions",
    "package": "reihlinstinct/repo-checks",
    "version": null,
-   "spec": "5d4442070254cdc98f36a1cdbe8137b8cb014d30",
+   "spec": "c2f8c84fbe0f336bf7cedae46547cc4645e807d5",
    "repo": "municipal-photo-model",
    "file": ".github/workflows/privacy-guard.yml",
    "direct": true
@@ -5603,7 +4991,7 @@
    "ecosystem": "GitHub Actions",
    "package": "actions/download-artifact",
    "version": null,
-   "spec": "37930b1c2abaa49bbe596cd826c3c89aef350131",
+   "spec": "9000827ccba6bdab643e8b6fd33ac0654aef8333",
    "repo": "parcel-coverage-audit",
    "file": ".github/workflows/ci.yml",
    "direct": true
@@ -5621,7 +5009,7 @@
    "ecosystem": "GitHub Actions",
    "package": "github/codeql-action",
    "version": null,
-   "spec": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
+   "spec": "33d7b85da1a04171e211befe2c739303b9a4c066",
    "repo": "parcel-coverage-audit",
    "file": ".github/workflows/codeql.yml",
    "direct": true
@@ -5630,7 +5018,7 @@
    "ecosystem": "GitHub Actions",
    "package": "github/codeql-action",
    "version": null,
-   "spec": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
+   "spec": "33d7b85da1a04171e211befe2c739303b9a4c066",
    "repo": "parcel-coverage-audit",
    "file": ".github/workflows/codeql.yml",
    "direct": true
@@ -5639,7 +5027,7 @@
    "ecosystem": "GitHub Actions",
    "package": "github/codeql-action",
    "version": null,
-   "spec": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
+   "spec": "33d7b85da1a04171e211befe2c739303b9a4c066",
    "repo": "parcel-coverage-audit",
    "file": ".github/workflows/codeql.yml",
    "direct": true
@@ -5675,7 +5063,7 @@
    "ecosystem": "GitHub Actions",
    "package": "reihlinstinct/repo-checks",
    "version": null,
-   "spec": "5d4442070254cdc98f36a1cdbe8137b8cb014d30",
+   "spec": "c2f8c84fbe0f336bf7cedae46547cc4645e807d5",
    "repo": "parcel-coverage-audit",
    "file": ".github/workflows/privacy-guard.yml",
    "direct": true
@@ -5711,7 +5099,7 @@
    "ecosystem": "GitHub Actions",
    "package": "github/codeql-action",
    "version": null,
-   "spec": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
+   "spec": "33d7b85da1a04171e211befe2c739303b9a4c066",
    "repo": "parcel-coverage-audit",
    "file": ".github/workflows/scorecard.yml",
    "direct": true
@@ -5828,7 +5216,7 @@
    "ecosystem": "GitHub Actions",
    "package": "reihlinstinct/repo-checks",
    "version": null,
-   "spec": "5d4442070254cdc98f36a1cdbe8137b8cb014d30",
+   "spec": "c2f8c84fbe0f336bf7cedae46547cc4645e807d5",
    "repo": "parking-category-model",
    "file": ".github/workflows/privacy-guard.yml",
    "direct": true
@@ -5933,10 +5321,19 @@
    "direct": true
   },
   {
+   "ecosystem": "PyPI",
+   "package": "coverage",
+   "version": null,
+   "spec": ">=7",
+   "repo": "parking-category-model",
+   "file": "pyproject.toml",
+   "direct": true
+  },
+  {
    "ecosystem": "GitHub Actions",
    "package": "actions/add-to-project",
    "version": null,
-   "spec": "5afcf98fcd03f1c2f92c3c83f58ae24323cc57fd",
+   "spec": "f2c1f1fa649a891be84948ea89b5dfba1526ef05",
    "repo": "parking-report-helper",
    "file": ".github/workflows/add-to-project.yml",
    "direct": true
@@ -5981,7 +5378,7 @@
    "ecosystem": "GitHub Actions",
    "package": "github/codeql-action",
    "version": null,
-   "spec": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
+   "spec": "33d7b85da1a04171e211befe2c739303b9a4c066",
    "repo": "parking-report-helper",
    "file": ".github/workflows/codeql.yml",
    "direct": true
@@ -5990,7 +5387,7 @@
    "ecosystem": "GitHub Actions",
    "package": "github/codeql-action",
    "version": null,
-   "spec": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
+   "spec": "33d7b85da1a04171e211befe2c739303b9a4c066",
    "repo": "parking-report-helper",
    "file": ".github/workflows/codeql.yml",
    "direct": true
@@ -6071,7 +5468,7 @@
    "ecosystem": "GitHub Actions",
    "package": "reihlinstinct/repo-checks",
    "version": null,
-   "spec": "5d4442070254cdc98f36a1cdbe8137b8cb014d30",
+   "spec": "c2f8c84fbe0f336bf7cedae46547cc4645e807d5",
    "repo": "parking-report-helper",
    "file": ".github/workflows/privacy-guard.yml",
    "direct": true
@@ -6116,7 +5513,7 @@
    "ecosystem": "GitHub Actions",
    "package": "github/codeql-action",
    "version": null,
-   "spec": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
+   "spec": "33d7b85da1a04171e211befe2c739303b9a4c066",
    "repo": "parking-report-helper",
    "file": ".github/workflows/scorecard.yml",
    "direct": true
@@ -6350,7 +5747,7 @@
    "ecosystem": "GitHub Actions",
    "package": "reihlinstinct/repo-checks",
    "version": null,
-   "spec": "5d4442070254cdc98f36a1cdbe8137b8cb014d30",
+   "spec": "c2f8c84fbe0f336bf7cedae46547cc4645e807d5",
    "repo": "parking-report-intake",
    "file": ".github/workflows/privacy-guard.yml",
    "direct": true
@@ -6386,7 +5783,7 @@
    "ecosystem": "GitHub Actions",
    "package": "github/codeql-action",
    "version": null,
-   "spec": "1fc58d04a4d4374f921bdac573c3811c240f9c26",
+   "spec": "33d7b85da1a04171e211befe2c739303b9a4c066",
    "repo": "parking-report-intake",
    "file": ".github/workflows/scorecard.yml",
    "direct": true
@@ -6557,7 +5954,16 @@
    "ecosystem": "GitHub Actions",
    "package": "actions/setup-java",
    "version": null,
-   "spec": "77dd5b2ce225ea11469928ac317850245a74ae78",
+   "spec": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/android.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/cache",
+   "version": null,
+   "spec": "55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
    "repo": "parking-reporter-app",
    "file": ".github/workflows/android.yml",
    "direct": true
@@ -6585,6 +5991,15 @@
    "package": "actions/upload-artifact",
    "version": null,
    "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/android.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/cache",
+   "version": null,
+   "spec": "55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
    "repo": "parking-reporter-app",
    "file": ".github/workflows/android.yml",
    "direct": true
@@ -6602,7 +6017,16 @@
    "ecosystem": "GitHub Actions",
    "package": "actions/setup-java",
    "version": null,
-   "spec": "77dd5b2ce225ea11469928ac317850245a74ae78",
+   "spec": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/android.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/cache",
+   "version": null,
+   "spec": "55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
    "repo": "parking-reporter-app",
    "file": ".github/workflows/android.yml",
    "direct": true
@@ -6632,6 +6056,195 @@
    "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
    "repo": "parking-reporter-app",
    "file": ".github/workflows/android.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/api-bridge.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/setup-java",
+   "version": null,
+   "spec": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/api-bridge.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/cache",
+   "version": null,
+   "spec": "55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/api-bridge.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/cache",
+   "version": null,
+   "spec": "55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/api-bridge.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/api-vpn-login-proof.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/setup-java",
+   "version": null,
+   "spec": "77dd5b2ce225ea11469928ac317850245a74ae78",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/api-vpn-login-proof.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/api29-memory.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/setup-java",
+   "version": null,
+   "spec": "77dd5b2ce225ea11469928ac317850245a74ae78",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/api29-memory.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "reactivecircus/android-emulator-runner",
+   "version": null,
+   "spec": "a421e43855164a8197daf9d8d40fe71c6996bb0d",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/api29-memory.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/upload-artifact",
+   "version": null,
+   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/api29-memory.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/api29-memory.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/api29-recovery-proof.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/setup-java",
+   "version": null,
+   "spec": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/api29-recovery-proof.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "reactivecircus/android-emulator-runner",
+   "version": null,
+   "spec": "a421e43855164a8197daf9d8d40fe71c6996bb0d",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/api29-recovery-proof.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/upload-artifact",
+   "version": null,
+   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/api29-recovery-proof.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/approved-case-batch.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/approved-case-batch.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/setup-java",
+   "version": null,
+   "spec": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/approved-case-batch.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/upload-artifact",
+   "version": null,
+   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/approved-case-batch.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/case-readonly-nov23.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/upload-artifact",
+   "version": null,
+   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/case-readonly-nov23.yml",
    "direct": true
   },
   {
@@ -6645,6 +6258,24 @@
   },
   {
    "ecosystem": "GitHub Actions",
+   "package": "google/clusterfuzzlite",
+   "version": null,
+   "spec": "52ecc61cb587ee99c26825a112a21abf19c7448c",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/clusterfuzzlite.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "google/clusterfuzzlite",
+   "version": null,
+   "spec": "52ecc61cb587ee99c26825a112a21abf19c7448c",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/clusterfuzzlite.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
    "package": "actions/checkout",
    "version": null,
    "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -6656,7 +6287,7 @@
    "ecosystem": "GitHub Actions",
    "package": "actions/setup-java",
    "version": null,
-   "spec": "77dd5b2ce225ea11469928ac317850245a74ae78",
+   "spec": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
    "repo": "parking-reporter-app",
    "file": ".github/workflows/codeql.yml",
    "direct": true
@@ -6692,7 +6323,16 @@
    "ecosystem": "GitHub Actions",
    "package": "actions/setup-java",
    "version": null,
-   "spec": "77dd5b2ce225ea11469928ac317850245a74ae78",
+   "spec": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/display-weekly.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/cache",
+   "version": null,
+   "spec": "55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
    "repo": "parking-reporter-app",
    "file": ".github/workflows/display-weekly.yml",
    "direct": true
@@ -6728,7 +6368,7 @@
    "ecosystem": "GitHub Actions",
    "package": "actions/setup-java",
    "version": null,
-   "spec": "77dd5b2ce225ea11469928ac317850245a74ae78",
+   "spec": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
    "repo": "parking-reporter-app",
    "file": ".github/workflows/emulator-rotating.yml",
    "direct": true
@@ -6749,6 +6389,114 @@
    "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
    "repo": "parking-reporter-app",
    "file": ".github/workflows/emulator-rotating.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/emulator-snapshot-benchmark.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/setup-java",
+   "version": null,
+   "spec": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/emulator-snapshot-benchmark.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "reactivecircus/android-emulator-runner",
+   "version": null,
+   "spec": "a421e43855164a8197daf9d8d40fe71c6996bb0d",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/emulator-snapshot-benchmark.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/upload-artifact",
+   "version": null,
+   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/emulator-snapshot-benchmark.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/emulator-snapshot-benchmark.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/download-artifact",
+   "version": null,
+   "spec": "9000827ccba6bdab643e8b6fd33ac0654aef8333",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/emulator-snapshot-benchmark.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/emulator-snapshot-producer.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/setup-java",
+   "version": null,
+   "spec": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/emulator-snapshot-producer.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/cache",
+   "version": null,
+   "spec": "55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/emulator-snapshot-producer.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "reactivecircus/android-emulator-runner",
+   "version": null,
+   "spec": "a421e43855164a8197daf9d8d40fe71c6996bb0d",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/emulator-snapshot-producer.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/cache",
+   "version": null,
+   "spec": "55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/emulator-snapshot-producer.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/emulator-snapshot-restore-proof.yml",
    "direct": true
   },
   {
@@ -6764,7 +6512,7 @@
    "ecosystem": "GitHub Actions",
    "package": "actions/setup-java",
    "version": null,
-   "spec": "77dd5b2ce225ea11469928ac317850245a74ae78",
+   "spec": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
    "repo": "parking-reporter-app",
    "file": ".github/workflows/emulator-weekly.yml",
    "direct": true
@@ -6802,6 +6550,24 @@
    "version": null,
    "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
    "repo": "parking-reporter-app",
+   "file": ".github/workflows/gitleaks.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "gitleaks/gitleaks-action",
+   "version": null,
+   "spec": "e0c47f4f8be36e29cdc102c57e68cb5cbf0e8d1e",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/gitleaks.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-app",
    "file": ".github/workflows/layout.yml",
    "direct": true
   },
@@ -6811,6 +6577,33 @@
    "version": null,
    "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
    "repo": "parking-reporter-app",
+   "file": ".github/workflows/live-batch-hybrid.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/setup-java",
+   "version": null,
+   "spec": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/live-batch-hybrid.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/upload-artifact",
+   "version": null,
+   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/live-batch-hybrid.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-app",
    "file": ".github/workflows/live-emulator-e2e.yml",
    "direct": true
   },
@@ -6818,7 +6611,7 @@
    "ecosystem": "GitHub Actions",
    "package": "actions/setup-java",
    "version": null,
-   "spec": "77dd5b2ce225ea11469928ac317850245a74ae78",
+   "spec": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
    "repo": "parking-reporter-app",
    "file": ".github/workflows/live-emulator-e2e.yml",
    "direct": true
@@ -6872,7 +6665,7 @@
    "ecosystem": "GitHub Actions",
    "package": "actions/setup-java",
    "version": null,
-   "spec": "b843ebf9b913146b38da2eaa7aeddf76074ae1ad",
+   "spec": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
    "repo": "parking-reporter-app",
    "file": ".github/workflows/m0-engine-trial.yml",
    "direct": true
@@ -6890,7 +6683,7 @@
    "ecosystem": "GitHub Actions",
    "package": "actions/setup-java",
    "version": null,
-   "spec": "b843ebf9b913146b38da2eaa7aeddf76074ae1ad",
+   "spec": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
    "repo": "parking-reporter-app",
    "file": ".github/workflows/m0-engine-trial.yml",
    "direct": true
@@ -6935,7 +6728,7 @@
    "ecosystem": "GitHub Actions",
    "package": "actions/setup-java",
    "version": null,
-   "spec": "77dd5b2ce225ea11469928ac317850245a74ae78",
+   "spec": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
    "repo": "parking-reporter-app",
    "file": ".github/workflows/namespace-upgrade-proof.yml",
    "direct": true
@@ -6956,6 +6749,33 @@
    "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
    "repo": "parking-reporter-app",
    "file": ".github/workflows/namespace-upgrade-proof.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/persistent-preview.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/setup-java",
+   "version": null,
+   "spec": "77dd5b2ce225ea11469928ac317850245a74ae78",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/persistent-preview.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/upload-artifact",
+   "version": null,
+   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/persistent-preview.yml",
    "direct": true
   },
   {
@@ -6971,7 +6791,7 @@
    "ecosystem": "GitHub Actions",
    "package": "reihlinstinct/repo-checks",
    "version": null,
-   "spec": "5d4442070254cdc98f36a1cdbe8137b8cb014d30",
+   "spec": "c2f8c84fbe0f336bf7cedae46547cc4645e807d5",
    "repo": "parking-reporter-app",
    "file": ".github/workflows/privacy-guard.yml",
    "direct": true
@@ -6989,7 +6809,7 @@
    "ecosystem": "GitHub Actions",
    "package": "actions/setup-java",
    "version": null,
-   "spec": "77dd5b2ce225ea11469928ac317850245a74ae78",
+   "spec": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
    "repo": "parking-reporter-app",
    "file": ".github/workflows/private-ocr-benchmark.yml",
    "direct": true
@@ -7010,6 +6830,24 @@
    "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
    "repo": "parking-reporter-app",
    "file": ".github/workflows/private-ocr-benchmark.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/readme-dashboard.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/readme-dashboard.yml",
    "direct": true
   },
   {
@@ -7044,6 +6882,15 @@
    "package": "actions/checkout",
    "version": null,
    "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/repository-checks.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/setup-java",
+   "version": null,
+   "spec": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
    "repo": "parking-reporter-app",
    "file": ".github/workflows/repository-checks.yml",
    "direct": true
@@ -7117,6 +6964,105 @@
    "version": null,
    "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
    "repo": "parking-reporter-app",
+   "file": ".github/workflows/side-by-side-preview.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/setup-java",
+   "version": null,
+   "spec": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/side-by-side-preview.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/cache",
+   "version": null,
+   "spec": "55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/side-by-side-preview.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/upload-artifact",
+   "version": null,
+   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/side-by-side-preview.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/submission-branch.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/submission-branch.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/setup-java",
+   "version": null,
+   "spec": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/submission-branch.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/upload-artifact",
+   "version": null,
+   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/submission-branch.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/supervised-api-trial.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/setup-java",
+   "version": null,
+   "spec": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/supervised-api-trial.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/upload-artifact",
+   "version": null,
+   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/supervised-api-trial.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-app",
    "file": ".github/workflows/trial-data-rotation.yml",
    "direct": true
   },
@@ -7127,6 +7073,33 @@
    "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
    "repo": "parking-reporter-app",
    "file": ".github/workflows/trial-data-rotation.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/two-car-ci.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/setup-java",
+   "version": null,
+   "spec": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/two-car-ci.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/upload-artifact",
+   "version": null,
+   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/two-car-ci.yml",
    "direct": true
   },
   {
@@ -7232,7 +7205,7 @@
    "ecosystem": "GitHub Actions",
    "package": "actions/checkout",
    "version": null,
-   "spec": "11bd71901bbe5b1630ceea73d27597364c9af683",
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
    "repo": "parking-reporter-ios",
    "file": ".github/workflows/ios-compat.yml",
    "direct": true
@@ -7241,7 +7214,7 @@
    "ecosystem": "GitHub Actions",
    "package": "actions/upload-artifact",
    "version": null,
-   "spec": "ea165f8d65b6e75b540449e92b4886f43607fa02",
+   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
    "repo": "parking-reporter-ios",
    "file": ".github/workflows/ios-compat.yml",
    "direct": true
@@ -7250,7 +7223,7 @@
    "ecosystem": "GitHub Actions",
    "package": "actions/checkout",
    "version": null,
-   "spec": "11bd71901bbe5b1630ceea73d27597364c9af683",
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
    "repo": "parking-reporter-ios",
    "file": ".github/workflows/ios-screens.yml",
    "direct": true
@@ -7259,7 +7232,7 @@
    "ecosystem": "GitHub Actions",
    "package": "actions/upload-artifact",
    "version": null,
-   "spec": "ea165f8d65b6e75b540449e92b4886f43607fa02",
+   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
    "repo": "parking-reporter-ios",
    "file": ".github/workflows/ios-screens.yml",
    "direct": true
@@ -7268,7 +7241,7 @@
    "ecosystem": "GitHub Actions",
    "package": "actions/checkout",
    "version": null,
-   "spec": "11bd71901bbe5b1630ceea73d27597364c9af683",
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
    "repo": "parking-reporter-ios",
    "file": ".github/workflows/ios.yml",
    "direct": true
@@ -7277,7 +7250,7 @@
    "ecosystem": "GitHub Actions",
    "package": "actions/upload-artifact",
    "version": null,
-   "spec": "ea165f8d65b6e75b540449e92b4886f43607fa02",
+   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
    "repo": "parking-reporter-ios",
    "file": ".github/workflows/ios.yml",
    "direct": true
@@ -7286,7 +7259,7 @@
    "ecosystem": "GitHub Actions",
    "package": "actions/checkout",
    "version": null,
-   "spec": "11bd71901bbe5b1630ceea73d27597364c9af683",
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
    "repo": "parking-reporter-ios",
    "file": ".github/workflows/ios.yml",
    "direct": true
@@ -7331,9 +7304,27 @@
    "ecosystem": "GitHub Actions",
    "package": "reihlinstinct/repo-checks",
    "version": null,
-   "spec": "5d4442070254cdc98f36a1cdbe8137b8cb014d30",
+   "spec": "c2f8c84fbe0f336bf7cedae46547cc4645e807d5",
    "repo": "parking-reporter-ios",
    "file": ".github/workflows/privacy-guard.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-ios",
+   "file": ".github/workflows/readme-dashboard.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-ios",
+   "file": ".github/workflows/readme-dashboard.yml",
    "direct": true
   },
   {
@@ -7358,7 +7349,7 @@
    "ecosystem": "GitHub Actions",
    "package": "ossf/scorecard-action",
    "version": null,
-   "spec": "fa7117db83c52d787ae5a89f350999701505d78e",
+   "spec": "23f22cd43608bae7a1f1fa2603d7314dee9538a5",
    "repo": "parking-reporter-ios",
    "file": ".github/workflows/scorecard.yml",
    "direct": true
@@ -7644,6 +7635,15 @@
   },
   {
    "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-stats",
+   "file": ".github/workflows/tests.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
    "package": "actions/setup-python",
    "version": null,
    "spec": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
@@ -7773,6 +7773,15 @@
    "package": "astral-sh/setup-uv",
    "version": null,
    "spec": "fac544c07dec837d0ccb6301d7b5580bf5edae39",
+   "repo": "pyhems",
+   "file": ".github/workflows/ci.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/upload-artifact",
+   "version": null,
+   "spec": "043fb46d1a93c77aae656e7c1c64a875d1fc6a0a",
    "repo": "pyhems",
    "file": ".github/workflows/ci.yml",
    "direct": true
@@ -8062,6 +8071,15 @@
    "version": null,
    "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
    "repo": "repo-checks",
+   "file": ".github/workflows/a11y.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "repo-checks",
    "file": ".github/workflows/ci.yml",
    "direct": true
   },
@@ -8144,6 +8162,24 @@
    "spec": "ed597411d8f924073f98dfc5c65a23a2325f34cd",
    "repo": "repo-checks",
    "file": ".github/workflows/private-name-guard.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "repo-checks",
+   "file": ".github/workflows/review-findings.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "reihlinstinct/repo-checks",
+   "version": null,
+   "spec": "7e4b1e275be3c04034d7b00afa8051f4be0d5962",
+   "repo": "repo-checks",
+   "file": ".github/workflows/review-findings.yml",
    "direct": true
   },
   {
@@ -8411,7 +8447,7 @@
    "ecosystem": "GitHub Actions",
    "package": "reihlinstinct/repo-checks",
    "version": null,
-   "spec": "5d4442070254cdc98f36a1cdbe8137b8cb014d30",
+   "spec": "c2f8c84fbe0f336bf7cedae46547cc4645e807d5",
    "repo": "shabbat-fridge",
    "file": ".github/workflows/privacy-guard.yml",
    "direct": true
@@ -8510,7 +8546,7 @@
    "ecosystem": "npm",
    "package": "@hebcal/core",
    "version": null,
-   "spec": "^6.14.7",
+   "spec": "^6.16.0",
    "repo": "shabbat-fridge",
    "file": "package.json",
    "direct": true
@@ -8797,7 +8833,7 @@
   {
    "ecosystem": "npm",
    "package": "@hebcal/core",
-   "version": "6.14.7",
+   "version": "6.16.0",
    "spec": null,
    "repo": "shabbat-fridge",
    "file": "package-lock.json",
@@ -9517,7 +9553,7 @@
   {
    "ecosystem": "npm",
    "package": "temporal-polyfill",
-   "version": "1.0.6",
+   "version": "1.0.8",
    "spec": null,
    "repo": "shabbat-fridge",
    "file": "package-lock.json",
@@ -9535,7 +9571,7 @@
   {
    "ecosystem": "npm",
    "package": "temporal-utils",
-   "version": "1.0.3",
+   "version": "1.0.4",
    "spec": null,
    "repo": "shabbat-fridge",
    "file": "package-lock.json",
@@ -9725,7 +9761,7 @@
    "ecosystem": "GitHub Actions",
    "package": "reihlinstinct/repo-checks",
    "version": null,
-   "spec": "5d4442070254cdc98f36a1cdbe8137b8cb014d30",
+   "spec": "c2f8c84fbe0f336bf7cedae46547cc4645e807d5",
    "repo": "wa-headless-cli",
    "file": ".github/workflows/privacy-guard.yml",
    "direct": true
@@ -10903,8 +10939,8 @@
   {
    "ecosystem": "GitHub Actions",
    "package": "actions/checkout",
-   "version": "4",
-   "spec": "v4",
+   "version": "7",
+   "spec": "v7",
    "repo": "wa-link-generator",
    "file": ".github/workflows/ci.yml",
    "direct": true
@@ -10912,8 +10948,8 @@
   {
    "ecosystem": "GitHub Actions",
    "package": "actions/setup-node",
-   "version": "4",
-   "spec": "v4",
+   "version": "7",
+   "spec": "v7",
    "repo": "wa-link-generator",
    "file": ".github/workflows/ci.yml",
    "direct": true
@@ -10921,8 +10957,8 @@
   {
    "ecosystem": "GitHub Actions",
    "package": "actions/checkout",
-   "version": "4",
-   "spec": "v4",
+   "version": "7",
+   "spec": "v7",
    "repo": "wa-link-generator",
    "file": ".github/workflows/ci.yml",
    "direct": true
@@ -10930,8 +10966,8 @@
   {
    "ecosystem": "GitHub Actions",
    "package": "actions/setup-node",
-   "version": "4",
-   "spec": "v4",
+   "version": "7",
+   "spec": "v7",
    "repo": "wa-link-generator",
    "file": ".github/workflows/ci.yml",
    "direct": true
@@ -10939,6 +10975,15 @@
   {
    "ecosystem": "GitHub Actions",
    "package": "actions/checkout",
+   "version": "7",
+   "spec": "v7",
+   "repo": "wa-link-generator",
+   "file": ".github/workflows/codeql.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "github/codeql-action",
    "version": "4",
    "spec": "v4",
    "repo": "wa-link-generator",
@@ -10948,17 +10993,8 @@
   {
    "ecosystem": "GitHub Actions",
    "package": "github/codeql-action",
-   "version": "3",
-   "spec": "v3",
-   "repo": "wa-link-generator",
-   "file": ".github/workflows/codeql.yml",
-   "direct": true
-  },
-  {
-   "ecosystem": "GitHub Actions",
-   "package": "github/codeql-action",
-   "version": "3",
-   "spec": "v3",
+   "version": "4",
+   "spec": "v4",
    "repo": "wa-link-generator",
    "file": ".github/workflows/codeql.yml",
    "direct": true
@@ -10980,6 +11016,780 @@
    "repo": "wa-link-generator",
    "file": "package.json",
    "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@puppeteer/browsers",
+   "version": "2.6.1",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@tootallnate/quickjs-emscripten",
+   "version": "0.23.0",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@types/node",
+   "version": "26.6.6",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@types/yauzl",
+   "version": "2.10.3",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "agent-base",
+   "version": "7.1.4",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "ansi-regex",
+   "version": "5.0.1",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "ansi-styles",
+   "version": "4.3.0",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "ast-types",
+   "version": "0.13.4",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "axe-core",
+   "version": "4.14.1",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "b4a",
+   "version": "1.9.0",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "bare-buffer",
+   "version": "3.7.3",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "bare-events",
+   "version": "2.9.2",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "bare-fs",
+   "version": "4.8.4",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "bare-path",
+   "version": "3.1.3",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "bare-stream",
+   "version": "2.13.4",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "bare-url",
+   "version": "2.5.8",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "base64-js",
+   "version": "1.5.1",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "basic-ftp",
+   "version": "5.3.1",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "buffer",
+   "version": "5.7.1",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "buffer-crc32",
+   "version": "0.2.13",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "chromium-bidi",
+   "version": "0.11.0",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "cliui",
+   "version": "8.0.1",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "color-convert",
+   "version": "2.0.1",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "color-name",
+   "version": "1.1.4",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "data-uri-to-buffer",
+   "version": "6.0.2",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "debug",
+   "version": "4.4.3",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "degenerator",
+   "version": "5.0.1",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "devtools-protocol",
+   "version": "0.0.1367902",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "emoji-regex",
+   "version": "8.0.0",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "end-of-stream",
+   "version": "1.4.5",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "escalade",
+   "version": "3.2.0",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "escodegen",
+   "version": "2.1.0",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "esprima",
+   "version": "4.0.1",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "estraverse",
+   "version": "5.3.0",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "esutils",
+   "version": "2.0.3",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "events-universal",
+   "version": "1.0.1",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "extract-zip",
+   "version": "2.0.1",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "fast-fifo",
+   "version": "1.3.2",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "fd-slicer",
+   "version": "1.1.0",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "get-caller-file",
+   "version": "2.0.5",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "get-stream",
+   "version": "5.2.0",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "get-uri",
+   "version": "6.0.5",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "http-proxy-agent",
+   "version": "7.0.2",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "https-proxy-agent",
+   "version": "7.0.6",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "ieee754",
+   "version": "1.2.1",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "ip-address",
+   "version": "10.7.6",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "is-fullwidth-code-point",
+   "version": "3.0.0",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "lru-cache",
+   "version": "7.18.3",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "mitt",
+   "version": "3.0.1",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "ms",
+   "version": "2.1.3",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "netmask",
+   "version": "2.1.1",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "once",
+   "version": "1.4.0",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "pac-proxy-agent",
+   "version": "7.2.0",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "pac-resolver",
+   "version": "7.0.1",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "pend",
+   "version": "1.2.0",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "progress",
+   "version": "2.0.3",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "proxy-agent",
+   "version": "6.5.0",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "proxy-from-env",
+   "version": "1.1.0",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "pump",
+   "version": "3.0.4",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "puppeteer-core",
+   "version": "23.11.1",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "require-directory",
+   "version": "2.1.1",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "semver",
+   "version": "7.8.6",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "smart-buffer",
+   "version": "4.2.0",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "socks",
+   "version": "2.8.10",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "socks-proxy-agent",
+   "version": "8.0.5",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "source-map",
+   "version": "0.6.1",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "streamx",
+   "version": "2.28.1",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "string-width",
+   "version": "4.2.3",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "strip-ansi",
+   "version": "6.0.1",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "tar-fs",
+   "version": "3.1.3",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "tar-stream",
+   "version": "3.2.2",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "teex",
+   "version": "1.0.1",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "text-decoder",
+   "version": "1.2.7",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "through",
+   "version": "2.3.8",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "tslib",
+   "version": "2.9.1",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "typed-query-selector",
+   "version": "2.12.4",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "unbzip2-stream",
+   "version": "1.4.3",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "undici-types",
+   "version": "8.9.0",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "wrap-ansi",
+   "version": "7.0.0",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "wrappy",
+   "version": "1.0.2",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "ws",
+   "version": "8.23.0",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "y18n",
+   "version": "5.0.8",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "yargs",
+   "version": "17.7.3",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "yargs-parser",
+   "version": "21.1.1",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "yauzl",
+   "version": "2.10.0",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "zod",
+   "version": "3.23.8",
+   "spec": null,
+   "repo": "wa-link-generator",
+   "file": "package-lock.json",
+   "direct": false
   },
   {
    "ecosystem": "GitHub Actions",
@@ -11282,7 +12092,7 @@
    "ecosystem": "GitHub Actions",
    "package": "reihlinstinct/repo-checks",
    "version": null,
-   "spec": "5d4442070254cdc98f36a1cdbe8137b8cb014d30",
+   "spec": "c2f8c84fbe0f336bf7cedae46547cc4645e807d5",
    "repo": "wd-face-recognition",
    "file": ".github/workflows/privacy-guard.yml",
    "direct": true
@@ -11309,7 +12119,7 @@
    "ecosystem": "GitHub Actions",
    "package": "ossf/scorecard-action",
    "version": null,
-   "spec": "fa7117db83c52d787ae5a89f350999701505d78e",
+   "spec": "23f22cd43608bae7a1f1fa2603d7314dee9538a5",
    "repo": "wd-face-recognition",
    "file": ".github/workflows/scorecard.yml",
    "direct": true
@@ -11362,8 +12172,8 @@
   {
    "ecosystem": "PyPI",
    "package": "ruff",
-   "version": "0.17.3",
-   "spec": "==0.17.3",
+   "version": "0.17.5",
+   "spec": "==0.17.5",
    "repo": "wd-face-recognition",
    "file": "requirements-dev.txt",
    "direct": true
@@ -11489,7 +12299,7 @@
    "ecosystem": "GitHub Actions",
    "package": "reihlinstinct/repo-checks",
    "version": null,
-   "spec": "5d4442070254cdc98f36a1cdbe8137b8cb014d30",
+   "spec": "c2f8c84fbe0f336bf7cedae46547cc4645e807d5",
    "repo": "website-e2e-checks",
    "file": ".github/workflows/privacy-guard.yml",
    "direct": true
@@ -11525,7 +12335,7 @@
    "ecosystem": "GitHub Actions",
    "package": "github/codeql-action",
    "version": null,
-   "spec": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
+   "spec": "33d7b85da1a04171e211befe2c739303b9a4c066",
    "repo": "website-e2e-checks",
    "file": ".github/workflows/scorecard.yml",
    "direct": true

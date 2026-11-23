@@ -1,1 +1,130 @@
-[]
+[
+ {
+  "id": "GHSA-7pqw-9j4j-h8q3",
+  "aliases": [
+   "CVE-2026-19693"
+  ],
+  "summary": "extract-zip allows arbitrary file writes through symlink archive entries",
+  "severity_score": 8.1,
+  "severity": "HIGH",
+  "ecosystem": "npm",
+  "package": "extract-zip",
+  "version": "2.0.1",
+  "fixed": [],
+  "modified": "2026-09-08T21:10:57.608811Z",
+  "locations": [
+   {
+    "repo": "wa-link-generator",
+    "file": "package-lock.json"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-jmr9-qjv8-65gv",
+  "aliases": [
+   "CVE-2026-56876"
+  ],
+  "summary": "extract-zip unvalidated symlink path traversal",
+  "severity_score": 8.1,
+  "severity": "HIGH",
+  "ecosystem": "npm",
+  "package": "extract-zip",
+  "version": "2.0.1",
+  "fixed": [],
+  "modified": "2026-09-10T03:51:08.769710691Z",
+  "locations": [
+   {
+    "repo": "wa-link-generator",
+    "file": "package-lock.json"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-mrhx-c7xc-m3w5",
+  "aliases": [
+   "CVE-2023-54404"
+  ],
+  "summary": "Zod can exhaust memory while validating oversized constrained collections",
+  "severity_score": 7.5,
+  "severity": "HIGH",
+  "ecosystem": "npm",
+  "package": "zod",
+  "version": "3.23.8",
+  "fixed": [
+   "4.6.6"
+  ],
+  "modified": "2026-10-23T18:30:09.376405885Z",
+  "locations": [
+   {
+    "repo": "wa-link-generator",
+    "file": "package-lock.json"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-r4jh-29pc-gfqr",
+  "aliases": [
+   "CVE-2026-126346"
+  ],
+  "summary": "basic-ftp: Uncaught exception crashes the Node.js process when a password (or resumed-download path) contains CR/LF",
+  "severity_score": 5.9,
+  "severity": "MEDIUM",
+  "ecosystem": "npm",
+  "package": "basic-ftp",
+  "version": "5.3.1",
+  "fixed": [
+   "6.2.3"
+  ],
+  "modified": "2026-11-12T22:30:03.983522899Z",
+  "locations": [
+   {
+    "repo": "wa-link-generator",
+    "file": "package-lock.json"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-5pm8-86m8-9m6r",
+  "aliases": [
+   "CVE-2026-126345"
+  ],
+  "summary": "basic-ftp: Uncaught TypeError in MLSD directory-listing parser via __proto__ fact name causes DoS in Client.list()",
+  "severity_score": 5.3,
+  "severity": "MEDIUM",
+  "ecosystem": "npm",
+  "package": "basic-ftp",
+  "version": "5.3.1",
+  "fixed": [
+   "6.2.4"
+  ],
+  "modified": "2026-11-12T21:45:03.430629333Z",
+  "locations": [
+   {
+    "repo": "wa-link-generator",
+    "file": "package-lock.json"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-c475-qrg2-pj4r",
+  "aliases": [
+   "CVE-2026-102990"
+  ],
+  "summary": "basic-ftp: Quadratic-time CPU denial of service in Client.list() Unix directory-listing parser (RE_LINE backtracking)",
+  "severity_score": null,
+  "severity": "UNKNOWN",
+  "ecosystem": "npm",
+  "package": "basic-ftp",
+  "version": "5.3.1",
+  "fixed": [
+   "6.2.1"
+  ],
+  "modified": "2026-10-01T15:00:04.517943812Z",
+  "locations": [
+   {
+    "repo": "wa-link-generator",
+    "file": "package-lock.json"
+   }
+  ]
+ }
+]
