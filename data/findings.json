@@ -40,6 +40,60 @@
   ]
  },
  {
+  "id": "GHSA-37g9-w4hg-h9qr",
+  "aliases": [
+   "CVE-2026-140009"
+  ],
+  "summary": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+  "severity_score": 7.5,
+  "severity": "HIGH",
+  "ecosystem": "npm",
+  "package": "ws",
+  "version": "8.21.0",
+  "fixed": [
+   "5.2.8",
+   "6.2.7",
+   "7.5.14",
+   "8.23.0"
+  ],
+  "modified": "2026-12-01T18:30:04.110817884Z",
+  "locations": [
+   {
+    "repo": "archive-mcp",
+    "file": "package-lock.json"
+   },
+   {
+    "repo": "geni-uploader",
+    "file": "oauth-bootstrap/package-lock.json"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-37g9-w4hg-h9qr",
+  "aliases": [
+   "CVE-2026-140009"
+  ],
+  "summary": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+  "severity_score": 7.5,
+  "severity": "HIGH",
+  "ecosystem": "npm",
+  "package": "ws",
+  "version": "8.22.1",
+  "fixed": [
+   "5.2.8",
+   "6.2.7",
+   "7.5.14",
+   "8.23.0"
+  ],
+  "modified": "2026-12-01T18:30:04.110817884Z",
+  "locations": [
+   {
+    "repo": "wa-headless-cli",
+    "file": "package-lock.json"
+   }
+  ]
+ },
+ {
   "id": "GHSA-mrhx-c7xc-m3w5",
   "aliases": [
    "CVE-2023-54404"
@@ -84,6 +138,28 @@
   ]
  },
  {
+  "id": "PYSEC-2026-2275",
+  "aliases": [
+   "CVE-2026-25645"
+  ],
+  "summary": "",
+  "severity_score": 5.5,
+  "severity": "MEDIUM",
+  "ecosystem": "PyPI",
+  "package": "requests",
+  "version": "2.32.3",
+  "fixed": [
+   "2.33.0"
+  ],
+  "modified": "2026-07-13T07:15:43.964902190Z",
+  "locations": [
+   {
+    "repo": "shipment-watch",
+    "file": "requirements.txt"
+   }
+  ]
+ },
+ {
   "id": "GHSA-5pm8-86m8-9m6r",
   "aliases": [
    "CVE-2026-126345"
@@ -102,6 +178,72 @@
    {
     "repo": "wa-link-generator",
     "file": "package-lock.json"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-9hjg-9r4m-mvj7",
+  "aliases": [
+   "CVE-2024-47081"
+  ],
+  "summary": "Requests vulnerable to .netrc credentials leak via malicious URLs",
+  "severity_score": 5.3,
+  "severity": "MEDIUM",
+  "ecosystem": "PyPI",
+  "package": "requests",
+  "version": "2.32.3",
+  "fixed": [
+   "2.32.4"
+  ],
+  "modified": "2026-10-19T20:00:04.716114530Z",
+  "locations": [
+   {
+    "repo": "shipment-watch",
+    "file": "requirements.txt"
+   }
+  ]
+ },
+ {
+  "id": "PYSEC-2026-1872",
+  "aliases": [
+   "CVE-2024-47081"
+  ],
+  "summary": "Requests vulnerable to .netrc credentials leak via malicious URLs",
+  "severity_score": 5.3,
+  "severity": "MEDIUM",
+  "ecosystem": "PyPI",
+  "package": "requests",
+  "version": "2.32.3",
+  "fixed": [
+   "2.32.4"
+  ],
+  "modified": "2026-07-07T17:47:00.332079836Z",
+  "locations": [
+   {
+    "repo": "shipment-watch",
+    "file": "requirements.txt"
+   }
+  ]
+ },
+ {
+  "id": "GHSA-gc5v-m9x4-r6x2",
+  "aliases": [
+   "CVE-2026-25645"
+  ],
+  "summary": "Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function",
+  "severity_score": 4.4,
+  "severity": "MEDIUM",
+  "ecosystem": "PyPI",
+  "package": "requests",
+  "version": "2.32.3",
+  "fixed": [
+   "2.33.0"
+  ],
+  "modified": "2026-09-10T03:50:39.207922076Z",
+  "locations": [
+   {
+    "repo": "shipment-watch",
+    "file": "requirements.txt"
    }
   ]
  },
