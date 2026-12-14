@@ -3319,6 +3319,24 @@
    "version": null,
    "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
    "repo": "geni-uploader",
+   "file": ".github/workflows/primary-relative-parent-addition.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/upload-artifact",
+   "version": null,
+   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+   "repo": "geni-uploader",
+   "file": ".github/workflows/primary-relative-parent-addition.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "geni-uploader",
    "file": ".github/workflows/primary-union-child-create.yml",
    "direct": true
   },
@@ -3517,6 +3535,24 @@
    "version": null,
    "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
    "repo": "geni-uploader",
+   "file": ".github/workflows/relative-parent-addition.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/upload-artifact",
+   "version": null,
+   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+   "repo": "geni-uploader",
+   "file": ".github/workflows/relative-parent-addition.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "geni-uploader",
    "file": ".github/workflows/runner-connectivity-check.yml",
    "direct": true
   },
@@ -3653,6 +3689,24 @@
    "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
    "repo": "geni-uploader",
    "file": ".github/workflows/token-probe.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "geni-uploader",
+   "file": ".github/workflows/tree-crawl.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/upload-artifact",
+   "version": null,
+   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+   "repo": "geni-uploader",
+   "file": ".github/workflows/tree-crawl.yml",
    "direct": true
   },
   {
@@ -8508,6 +8562,15 @@
   },
   {
    "ecosystem": "GitHub Actions",
+   "package": "actions/cache",
+   "version": null,
+   "spec": "55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/approved-case-batch.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
    "package": "actions/upload-artifact",
    "version": null,
    "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
@@ -12176,6 +12239,33 @@
    "spec": "0976a9cc34d3b34a5f8c65b45953678bba92f0b2",
    "repo": "tab-collaboration-playbook",
    "file": ".github/workflows/vuln-scan.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "tarnow-jewish-records-index",
+   "file": ".github/workflows/pii-scan.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "tarnow-jewish-records-index",
+   "file": ".github/workflows/pii-scan.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "tarnow-jewish-records-index",
+   "file": ".github/workflows/pii-scan.yml",
    "direct": true
   },
   {

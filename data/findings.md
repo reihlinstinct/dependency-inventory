@@ -1,6 +1,6 @@
 # Weekly vulnerability scan (public repos)
 
-Scanned 495 pinned packages from 1655 dependency records against OSV (osv.dev, includes the GitHub Advisory Database).
+Scanned 495 pinned packages from 1665 dependency records against OSV (osv.dev, includes the GitHub Advisory Database).
 
 **12 findings.**
 
