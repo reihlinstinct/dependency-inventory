@@ -1,8 +1,8 @@
 # Weekly vulnerability scan (public repos)
 
-Scanned 495 pinned packages from 1665 dependency records against OSV (osv.dev, includes the GitHub Advisory Database).
+Scanned 495 pinned packages from 1664 dependency records against OSV (osv.dev, includes the GitHub Advisory Database).
 
-**12 findings.**
+**13 findings.**
 
 | Severity | Package | Version | ID | CVE | Fixed in | Repos |
 |---|---|---|---|---|---|---|
@@ -11,6 +11,7 @@ Scanned 495 pinned packages from 1665 dependency records against OSV (osv.dev, i
 | HIGH (7.5) | `ws` | 8.21.0 | GHSA-37g9-w4hg-h9qr | CVE-2026-140009 | 5.2.8, 6.2.7, 7.5.14, 8.23.0 | archive-mcp, geni-uploader |
 | HIGH (7.5) | `ws` | 8.22.1 | GHSA-37g9-w4hg-h9qr | CVE-2026-140009 | 5.2.8, 6.2.7, 7.5.14, 8.23.0 | wa-headless-cli |
 | HIGH (7.5) | `zod` | 3.23.8 | GHSA-mrhx-c7xc-m3w5 | CVE-2023-54404 | 4.6.6 | wa-link-generator |
+| MEDIUM (6.2) | `semver` | 7.8.5 | GHSA-rfgr-cjwv-66j6 | CVE-2026-137201 | 5.7.3, 6.3.2, 7.8.6 | geni-uploader |
 | MEDIUM (5.9) | `basic-ftp` | 5.3.1 | GHSA-r4jh-29pc-gfqr | CVE-2026-126346 | 6.2.3 | wa-link-generator |
 | MEDIUM (5.5) | `requests` | 2.32.3 | PYSEC-2026-2275 | CVE-2026-25645 | 2.33.0 | shipment-watch |
 | MEDIUM (5.3) | `basic-ftp` | 5.3.1 | GHSA-5pm8-86m8-9m6r | CVE-2026-126345 | 6.2.4 | wa-link-generator |
@@ -49,6 +50,12 @@ ws: Memory exhaustion DoS via unbounded automatic pong responses
 Zod can exhaust memory while validating oversized constrained collections
 
 - `wa-link-generator` — package-lock.json
+
+## GHSA-rfgr-cjwv-66j6: semver 7.8.5
+
+node-semver has Regular Expression Denial of Service (ReDoS) in range parsing
+
+- `geni-uploader` — oauth-bootstrap/package-lock.json
 
 ## GHSA-r4jh-29pc-gfqr: basic-ftp 5.3.1
 
