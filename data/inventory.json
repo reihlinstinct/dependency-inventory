@@ -1480,6 +1480,24 @@
   {
    "ecosystem": "GitHub Actions",
    "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "beit-shemesh-moked",
+   "file": ".github/workflows/ci.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "beit-shemesh-moked",
+   "file": ".github/workflows/layout.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
    "version": "4",
    "spec": "v4",
    "repo": "bes3-workshop",
@@ -1948,6 +1966,1194 @@
   {
    "ecosystem": "GitHub Actions",
    "package": "actions/checkout",
+   "version": "4",
+   "spec": "v4",
+   "repo": "duty-roster-planner",
+   "file": ".github/workflows/deploy.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/setup-node",
+   "version": "4",
+   "spec": "v4",
+   "repo": "duty-roster-planner",
+   "file": ".github/workflows/deploy.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/configure-pages",
+   "version": "5",
+   "spec": "v5",
+   "repo": "duty-roster-planner",
+   "file": ".github/workflows/deploy.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/upload-pages-artifact",
+   "version": "3",
+   "spec": "v3",
+   "repo": "duty-roster-planner",
+   "file": ".github/workflows/deploy.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/deploy-pages",
+   "version": "4",
+   "spec": "v4",
+   "repo": "duty-roster-planner",
+   "file": ".github/workflows/deploy.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "react",
+   "version": null,
+   "spec": "^19.0.0",
+   "repo": "duty-roster-planner",
+   "file": "package.json",
+   "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "react-dom",
+   "version": null,
+   "spec": "^19.0.0",
+   "repo": "duty-roster-planner",
+   "file": "package.json",
+   "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@types/react",
+   "version": null,
+   "spec": "^19.0.0",
+   "repo": "duty-roster-planner",
+   "file": "package.json",
+   "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@types/react-dom",
+   "version": null,
+   "spec": "^19.0.0",
+   "repo": "duty-roster-planner",
+   "file": "package.json",
+   "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@vitejs/plugin-react",
+   "version": null,
+   "spec": "^4.3.0",
+   "repo": "duty-roster-planner",
+   "file": "package.json",
+   "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "typescript",
+   "version": null,
+   "spec": "^5.6.0",
+   "repo": "duty-roster-planner",
+   "file": "package.json",
+   "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "vite",
+   "version": null,
+   "spec": "^6.0.0",
+   "repo": "duty-roster-planner",
+   "file": "package.json",
+   "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@babel/code-frame",
+   "version": "7.29.7",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@babel/compat-data",
+   "version": "7.29.7",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@babel/core",
+   "version": "7.29.7",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@babel/generator",
+   "version": "7.29.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@babel/helper-compilation-targets",
+   "version": "7.29.7",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@babel/helper-globals",
+   "version": "7.29.7",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@babel/helper-module-imports",
+   "version": "7.29.7",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@babel/helper-module-transforms",
+   "version": "7.29.7",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@babel/helper-plugin-utils",
+   "version": "7.29.7",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@babel/helper-string-parser",
+   "version": "7.29.11",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@babel/helper-validator-identifier",
+   "version": "7.29.7",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@babel/helper-validator-option",
+   "version": "7.29.7",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@babel/helpers",
+   "version": "7.29.10",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@babel/parser",
+   "version": "7.29.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@babel/plugin-transform-react-jsx-self",
+   "version": "7.29.7",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@babel/plugin-transform-react-jsx-source",
+   "version": "7.29.7",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@babel/template",
+   "version": "7.29.7",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@babel/traverse",
+   "version": "7.29.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@babel/types",
+   "version": "7.29.11",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/aix-ppc64",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/android-arm",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/android-arm64",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/android-x64",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/darwin-arm64",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/darwin-x64",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/freebsd-arm64",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/freebsd-x64",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-arm",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-arm64",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-ia32",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-loong64",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-mips64el",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-ppc64",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-riscv64",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-s390x",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-x64",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/netbsd-arm64",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/netbsd-x64",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/openbsd-arm64",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/openbsd-x64",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/openharmony-arm64",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/sunos-x64",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/win32-arm64",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/win32-ia32",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/win32-x64",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@jridgewell/gen-mapping",
+   "version": "0.3.13",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@jridgewell/remapping",
+   "version": "2.3.5",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@jridgewell/resolve-uri",
+   "version": "3.1.2",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@jridgewell/sourcemap-codec",
+   "version": "1.6.0",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@jridgewell/trace-mapping",
+   "version": "0.3.31",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@napi-rs/lzma-linux-x64-gnu",
+   "version": "1.5.1",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rolldown/pluginutils",
+   "version": "1.0.0-beta.27",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-android-arm-eabi",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-android-arm64",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-android-x64",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-darwin-arm64",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-darwin-x64",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-freebsd-arm64",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-freebsd-x64",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-linux-arm-gnueabihf",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-linux-arm-musleabihf",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-linux-arm64-gnu",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-linux-arm64-musl",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-linux-loong64-gnu",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-linux-loong64-musl",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-linux-ppc64-gnu",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-linux-ppc64-musl",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-linux-riscv64-gnu",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-linux-riscv64-musl",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-linux-s390x-gnu",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-linux-x64-gnu",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-linux-x64-musl",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-openbsd-x64",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-openharmony-arm64",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-win32-arm64-msvc",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-win32-ia32-msvc",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-win32-x64-gnu",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@rollup/rollup-win32-x64-msvc",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@types/babel__core",
+   "version": "7.20.5",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@types/babel__generator",
+   "version": "7.27.0",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@types/babel__template",
+   "version": "7.4.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@types/babel__traverse",
+   "version": "7.28.0",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@types/estree",
+   "version": "1.0.10",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@types/react",
+   "version": "19.3.0",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@types/react-dom",
+   "version": "19.3.0",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@vitejs/plugin-react",
+   "version": "4.7.0",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "baseline-browser-mapping",
+   "version": "2.11.34",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "browserslist",
+   "version": "4.29.5",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "caniuse-lite",
+   "version": "1.0.30001820",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "convert-source-map",
+   "version": "2.0.0",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "csstype",
+   "version": "3.2.3",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "debug",
+   "version": "4.4.3",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "electron-to-chromium",
+   "version": "1.5.472",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "esbuild",
+   "version": "0.25.12",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "escalade",
+   "version": "3.2.0",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "fdir",
+   "version": "6.5.0",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "fsevents",
+   "version": "2.3.3",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "gensync",
+   "version": "1.0.0-beta.2",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "js-tokens",
+   "version": "4.0.0",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "jsesc",
+   "version": "3.1.0",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "json5",
+   "version": "2.2.3",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "lru-cache",
+   "version": "5.1.1",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "ms",
+   "version": "2.1.3",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "nanoid",
+   "version": "3.3.20",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "node-releases",
+   "version": "2.0.63",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "picocolors",
+   "version": "1.1.1",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "picomatch",
+   "version": "4.0.7",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "postcss",
+   "version": "8.5.32",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "react",
+   "version": "19.3.1",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "react-dom",
+   "version": "19.3.1",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "react-refresh",
+   "version": "0.17.0",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "rollup",
+   "version": "4.67.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "scheduler",
+   "version": "0.28.0",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "semver",
+   "version": "6.3.1",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "source-map-js",
+   "version": "1.2.2",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "tinyglobby",
+   "version": "0.2.17",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "typescript",
+   "version": "5.9.3",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "update-browserslist-db",
+   "version": "1.3.4",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "vite",
+   "version": "6.4.5",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "yallist",
+   "version": "3.1.1",
+   "spec": null,
+   "repo": "duty-roster-planner",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
    "version": null,
    "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
    "repo": "electricity-plan-calculator",
@@ -2039,7 +3245,7 @@
    "ecosystem": "GitHub Actions",
    "package": "github/codeql-action",
    "version": null,
-   "spec": "33d7b85da1a04171e211befe2c739303b9a4c066",
+   "spec": "1bd86f2fdb4b86187fa4059f16f31a3202acc9ea",
    "repo": "electricity-plan-calculator",
    "file": ".github/workflows/codeql.yml",
    "direct": true
@@ -2048,7 +3254,7 @@
    "ecosystem": "GitHub Actions",
    "package": "github/codeql-action",
    "version": null,
-   "spec": "33d7b85da1a04171e211befe2c739303b9a4c066",
+   "spec": "1bd86f2fdb4b86187fa4059f16f31a3202acc9ea",
    "repo": "electricity-plan-calculator",
    "file": ".github/workflows/codeql.yml",
    "direct": true
@@ -3103,6 +4309,24 @@
    "version": null,
    "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
    "repo": "geni-uploader",
+   "file": ".github/workflows/one-target-identity-read.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/upload-artifact",
+   "version": null,
+   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+   "repo": "geni-uploader",
+   "file": ".github/workflows/one-target-identity-read.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "geni-uploader",
    "file": ".github/workflows/one-time-parent-pilot.yml",
    "direct": true
   },
@@ -3283,6 +4507,15 @@
    "version": null,
    "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
    "repo": "geni-uploader",
+   "file": ".github/workflows/primary-owner-binding-read.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "geni-uploader",
    "file": ".github/workflows/primary-profile-edit.yml",
    "direct": true
   },
@@ -3365,6 +4598,15 @@
    "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
    "repo": "geni-uploader",
    "file": ".github/workflows/primary-union-child-create.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "geni-uploader",
+   "file": ".github/workflows/primary-upload-rate-probe.yml",
    "direct": true
   },
   {
@@ -3517,6 +4759,42 @@
    "version": null,
    "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
    "repo": "geni-uploader",
+   "file": ".github/workflows/publish-strict-image.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/upload-artifact",
+   "version": null,
+   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+   "repo": "geni-uploader",
+   "file": ".github/workflows/publish-strict-image.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "geni-uploader",
+   "file": ".github/workflows/publish-strict-image.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/download-artifact",
+   "version": null,
+   "spec": "9000827ccba6bdab643e8b6fd33ac0654aef8333",
+   "repo": "geni-uploader",
+   "file": ".github/workflows/publish-strict-image.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "geni-uploader",
    "file": ".github/workflows/reconcile-parent-addition.yml",
    "direct": true
   },
@@ -3596,7 +4874,7 @@
    "ecosystem": "GitHub Actions",
    "package": "ossf/scorecard-action",
    "version": null,
-   "spec": "fa7117db83c52d787ae5a89f350999701505d78e",
+   "spec": "23f22cd43608bae7a1f1fa2603d7314dee9538a5",
    "repo": "geni-uploader",
    "file": ".github/workflows/scorecard.yml",
    "direct": true
@@ -3729,6 +5007,15 @@
   },
   {
    "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "geni-uploader",
+   "file": ".github/workflows/verify-uploader-candidate-964.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
    "package": "reihlinstinct/dependency-inventory",
    "version": null,
    "spec": "0976a9cc34d3b34a5f8c65b45953678bba92f0b2",
@@ -3838,8 +5125,8 @@
   {
    "ecosystem": "PyPI",
    "package": "ruff",
-   "version": "0.17.3",
-   "spec": "==0.17.3",
+   "version": "0.17.5",
+   "spec": "==0.17.5",
    "repo": "geni-uploader",
    "file": "requirements-dev.txt",
    "direct": true
@@ -3847,8 +5134,8 @@
   {
    "ecosystem": "PyPI",
    "package": "coverage",
-   "version": "7.17.2",
-   "spec": "==7.17.2",
+   "version": "7.17.3",
+   "spec": "==7.17.3",
    "repo": "geni-uploader",
    "file": "requirements-dev.txt",
    "direct": true
@@ -5682,6 +6969,15 @@
   },
   {
    "ecosystem": "PyPI",
+   "package": "brotli",
+   "version": "1.2.1",
+   "spec": "==1.2.1",
+   "repo": "ginot-hair-plans",
+   "file": "requirements-lock.txt",
+   "direct": true
+  },
+  {
+   "ecosystem": "PyPI",
    "package": "certifi",
    "version": "2026.10.23",
    "spec": "==2026.10.23",
@@ -6356,6 +7652,15 @@
    "direct": true
   },
   {
+   "ecosystem": "PyPI",
+   "package": "brotli",
+   "version": null,
+   "spec": ">=1.2.1",
+   "repo": "ginot-hair-plans",
+   "file": "requirements.txt",
+   "direct": true
+  },
+  {
    "ecosystem": "GitHub Actions",
    "package": "actions/checkout",
    "version": null,
@@ -6475,8 +7780,8 @@
   {
    "ecosystem": "PyPI",
    "package": "playwright",
-   "version": "1.64.1",
-   "spec": "==1.64.1",
+   "version": "1.65.2",
+   "spec": "==1.65.2",
    "repo": "givatayim-106-adapter",
    "file": "pyproject.toml",
    "direct": true
@@ -6665,7 +7970,7 @@
    "ecosystem": "GitHub Actions",
    "package": "reihlinstinct/repo-checks",
    "version": null,
-   "spec": "c9a60fadeecab75bde9674e96b3d76a5e2fe6645",
+   "spec": "ff8c2514464e69cb3c08dd02a8469fd29c5f91e6",
    "repo": "hue-energy-estimates",
    "file": ".github/workflows/docs.yml",
    "direct": true
@@ -6750,6 +8055,942 @@
    "repo": "hue-energy-estimates",
    "file": ".github/workflows/vuln-scan.yml",
    "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "jerusalem-address-lookup",
+   "file": ".github/workflows/ci.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/setup-node",
+   "version": null,
+   "spec": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+   "repo": "jerusalem-address-lookup",
+   "file": ".github/workflows/ci.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "wrangler",
+   "version": null,
+   "spec": "4.177.0",
+   "repo": "jerusalem-address-lookup",
+   "file": "package.json",
+   "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@cloudflare/kv-asset-handler",
+   "version": "0.5.1",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@cloudflare/unenv-preset",
+   "version": "2.16.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@cloudflare/workerd-darwin-64",
+   "version": "1.20261217.1",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@cloudflare/workerd-darwin-arm64",
+   "version": "1.20261217.1",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@cloudflare/workerd-linux-64",
+   "version": "1.20261217.1",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@cloudflare/workerd-linux-arm64",
+   "version": "1.20261217.1",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@cloudflare/workerd-windows-64",
+   "version": "1.20261217.1",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@cloudflare/workers-types",
+   "version": "5.20261217.1",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@cloudflare/workers-utils",
+   "version": "0.67.1",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@cspotcode/source-map-support",
+   "version": "0.8.1",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@emnapi/runtime",
+   "version": "1.11.3",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/aix-ppc64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/android-arm",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/android-arm64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/android-x64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/darwin-arm64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/darwin-x64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/freebsd-arm64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/freebsd-x64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-arm",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-arm64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-ia32",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-loong64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-mips64el",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-ppc64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-riscv64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-s390x",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/linux-x64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/netbsd-arm64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/netbsd-x64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/openbsd-arm64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/openbsd-x64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/openharmony-arm64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/sunos-x64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/win32-arm64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/win32-ia32",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@esbuild/win32-x64",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/colour",
+   "version": "1.1.0",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-darwin-arm64",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-darwin-x64",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-freebsd-wasm32",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-libvips-darwin-arm64",
+   "version": "1.3.4",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-libvips-darwin-x64",
+   "version": "1.3.4",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-libvips-linux-arm",
+   "version": "1.3.4",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-libvips-linux-arm64",
+   "version": "1.3.4",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-libvips-linux-ppc64",
+   "version": "1.3.4",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-libvips-linux-riscv64",
+   "version": "1.3.4",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-libvips-linux-s390x",
+   "version": "1.3.4",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-libvips-linux-x64",
+   "version": "1.3.4",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-libvips-linuxmusl-arm64",
+   "version": "1.3.4",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-libvips-linuxmusl-x64",
+   "version": "1.3.4",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-linux-arm",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-linux-arm64",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-linux-ppc64",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-linux-riscv64",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-linux-s390x",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-linux-x64",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-linuxmusl-arm64",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-linuxmusl-x64",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-wasm32",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-webcontainers-wasm32",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-win32-arm64",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-win32-ia32",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@img/sharp-win32-x64",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@jridgewell/resolve-uri",
+   "version": "3.1.3",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@jridgewell/sourcemap-codec",
+   "version": "1.6.0",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@jridgewell/trace-mapping",
+   "version": "0.3.9",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@poppinss/colors",
+   "version": "4.1.6",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@poppinss/dumper",
+   "version": "0.6.5",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@poppinss/exception",
+   "version": "1.2.3",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@sindresorhus/is",
+   "version": "7.2.0",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@speed-highlight/core",
+   "version": "1.2.24",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@types/node",
+   "version": "26.6.12",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@types/ws",
+   "version": "8.5.10",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@types/yargs",
+   "version": "17.0.24",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "@types/yargs-parser",
+   "version": "21.0.3",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "chalk",
+   "version": "5.3.0",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "cookie",
+   "version": "1.1.1",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "detect-libc",
+   "version": "2.1.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "devtools-protocol",
+   "version": "0.0.1182435",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "dotenv",
+   "version": "16.3.1",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "error-stack-parser-es",
+   "version": "1.0.5",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "esbuild",
+   "version": "0.28.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "fsevents",
+   "version": "2.3.3",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "kleur",
+   "version": "4.1.5",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "miniflare",
+   "version": "5.20261217.1",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "path-to-regexp",
+   "version": "6.3.0",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "pathe",
+   "version": "2.0.3",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "semver",
+   "version": "7.8.6",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "sharp",
+   "version": "0.35.5",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "supports-color",
+   "version": "10.2.2",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "tslib",
+   "version": "2.9.1",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "undici",
+   "version": "8.13.1",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "undici-types",
+   "version": "8.9.0",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "unenv",
+   "version": "2.0.0-rc.24",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "workerd",
+   "version": "1.20261217.1",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "wrangler",
+   "version": "4.177.0",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "ws",
+   "version": "8.23.1",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "youch",
+   "version": "4.1.0-beta.10",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "youch-core",
+   "version": "0.3.3",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
+  },
+  {
+   "ecosystem": "npm",
+   "package": "zod",
+   "version": "4.6.6",
+   "spec": null,
+   "repo": "jerusalem-address-lookup",
+   "file": "package-lock.json",
+   "direct": false
   },
   {
    "ecosystem": "GitHub Actions",
@@ -8355,6 +10596,15 @@
   },
   {
    "ecosystem": "GitHub Actions",
+   "package": "actions/upload-artifact",
+   "version": null,
+   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/android.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
    "package": "actions/cache",
    "version": null,
    "spec": "55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
@@ -8971,6 +11221,24 @@
    "version": null,
    "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
    "repo": "parking-reporter-app",
+   "file": ".github/workflows/ios-bridge-broker.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/download-artifact",
+   "version": null,
+   "spec": "9000827ccba6bdab643e8b6fd33ac0654aef8333",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/ios-bridge-broker.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-app",
    "file": ".github/workflows/layout.yml",
    "direct": true
   },
@@ -9122,7 +11390,7 @@
    "ecosystem": "GitHub Actions",
    "package": "reihlinstinct/repo-checks",
    "version": null,
-   "spec": "c2f8c84fbe0f336bf7cedae46547cc4645e807d5",
+   "spec": "b762889c0f27661d0685c006d390ddd314b3518f",
    "repo": "parking-reporter-app",
    "file": ".github/workflows/privacy-guard.yml",
    "direct": true
@@ -9222,6 +11490,15 @@
    "package": "gradle/actions",
    "version": null,
    "spec": "ed408507eac070d1f99cc633dbcf757c94c7933a",
+   "repo": "parking-reporter-app",
+   "file": ".github/workflows/repository-checks.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/setup-node",
+   "version": null,
+   "spec": "249970729cb0ef3589644e2896645e5dc5ba9c38",
    "repo": "parking-reporter-app",
    "file": ".github/workflows/repository-checks.yml",
    "direct": true
@@ -9583,7 +11860,43 @@
    "version": null,
    "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
    "repo": "parking-reporter-ios",
+   "file": ".github/workflows/ios-screens.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/upload-artifact",
+   "version": null,
+   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+   "repo": "parking-reporter-ios",
+   "file": ".github/workflows/ios-screens.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-ios",
    "file": ".github/workflows/ios-vpn-proof.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "parking-reporter-ios",
+   "file": ".github/workflows/ios-workflow-export.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/upload-artifact",
+   "version": null,
+   "spec": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+   "repo": "parking-reporter-ios",
+   "file": ".github/workflows/ios-workflow-export.yml",
    "direct": true
   },
   {
@@ -12189,6 +14502,15 @@
   },
   {
    "ecosystem": "GitHub Actions",
+   "package": "reihlinstinct/gemini-pr-review",
+   "version": null,
+   "spec": "d0e3c66f4724b5fb5a6e6133aae43c8adaedf277",
+   "repo": "tab-collaboration-playbook",
+   "file": ".github/workflows/gemini-review.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
    "package": "actions/checkout",
    "version": null,
    "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -12230,6 +14552,15 @@
    "spec": "0976a9cc34d3b34a5f8c65b45953678bba92f0b2",
    "repo": "tab-collaboration-playbook",
    "file": ".github/workflows/vuln-scan.yml",
+   "direct": true
+  },
+  {
+   "ecosystem": "GitHub Actions",
+   "package": "actions/checkout",
+   "version": null,
+   "spec": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "repo": "tarnow-jewish-records-index",
+   "file": ".github/workflows/pii-scan.yml",
    "direct": true
   },
   {
